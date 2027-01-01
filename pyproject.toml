@@ -1,10 +1,14 @@
 [tool.poetry]
 name = "farady"
-version = "1.0.0"
+version = "1.1.0"
 description = "Islamic Inheritance Distribution Calculator (Faraid)"
 authors = ["Adam Ahmed <admin@sunnaassets.com>"]
 readme = "README.md"
 license = "AGPL-3.0-or-later"
+include = [
+    { path = "NOTICE", format = ["sdist", "wheel"] },
+    { path = "AI-POLICY.md", format = ["sdist", "wheel"] },
+]
 repository = "https://github.com/adamquant/farady"
 homepage = "https://github.com/adamquant/farady"
 keywords = ["islamic", "inheritance", "faraid", "estate", "calculator"]

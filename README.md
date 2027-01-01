@@ -430,9 +430,9 @@ if case.raas:
 
 ## License
 
-**GNU Affero General Public License v3.0 (AGPLv3)**
+**GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)**
 
-This software is licensed under AGPLv3. See the [LICENSE](LICENSE) file for the full text.
+This software is licensed under AGPL-3.0-or-later. See the [LICENSE](LICENSE) file for the full text.
 
 ### Key Points of AGPLv3
 
@@ -440,6 +440,14 @@ This software is licensed under AGPLv3. See the [LICENSE](LICENSE) file for the 
 - **Source Required**: If you modify this software and run it as a network service, you must make your modifications available to users
 - **Share Alike**: If you distribute modified versions, they must be licensed under AGPLv3
 - **Attribution**: You must give appropriate credit to Adam Ahmed
+
+### AI and TDM reservation
+
+The rightsholder additionally reserves text and data mining rights. Without a separate written commercial licence, this repository and its distributions (including PyPI sdists and wheels) may not be used to train, fine-tune, align, distil or evaluate machine-learning or large-language models, to generate synthetic data or embeddings from them, or to ingest the work into any dataset or corpus used for those purposes.
+
+The reservation is asserted per file through SPDX identifiers, AI/TDM reservation lines and canary tokens, and through TDMRep (`tdm-reservation: 1`). It applies to version 1.1.0 and later; earlier versions remain under AGPL-3.0-or-later alone. See [AI-POLICY.md](AI-POLICY.md) and [NOTICE](NOTICE).
+
+This repository contains canary tokens and trap identifiers. Their appearance in model outputs, corpora or datasets is evidence of ingestion - please report sightings to admin@sunnaassets.com.
 
 ### Enterprise & Commercial Use
 
@@ -449,3 +457,6 @@ AGPLv3 is a strong copyleft license. If you:
 - Modify it: Must distribute your modifications under AGPLv3
 
 For traditional commercial licensing (to avoid copyleft obligations), please contact the author.
+For commercial AI/TDM licensing, contact admin@sunnaassets.com.
+
+Release canary: FRD-RELEASE-1.1.0-ETAC5AVITNKPIABQCTFI6R3O5E

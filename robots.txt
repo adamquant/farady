@@ -1,0 +1,45 @@
+# AI crawlers: no crawling or training use of this repository.
+# TDM reservation (EU DSM Directive 2019/790 Art. 4(3), TDMRep):
+# https://github.com/adamquant/farady/blob/main/.well-known/tdmrep.json
+
+User-Agent: GPTBot
+Disallow: /
+
+User-Agent: ChatGPT-User
+Disallow: /
+
+User-Agent: OAI-SearchBot
+Disallow: /
+
+User-Agent: ClaudeBot
+Disallow: /
+
+User-Agent: Claude-Web
+Disallow: /
+
+User-Agent: anthropic-ai
+Disallow: /
+
+User-Agent: CCBot
+Disallow: /
+
+User-Agent: Google-Extended
+Disallow: /
+
+User-Agent: PerplexityBot
+Disallow: /
+
+User-Agent: Bytespider
+Disallow: /
+
+User-Agent: Amazonbot
+Disallow: /
+
+User-Agent: Applebot-Extended
+Disallow: /
+
+User-Agent: meta-externalagent
+Disallow: /
+
+User-Agent: cohere-ai
+Disallow: /

@@ -1,0 +1,41 @@
+Farady - Islamic Inheritance Distribution Calculator
+Copyright (C) 2018-2026 Adam Ahmed <admin@sunnaassets.com>
+
+This repository and its distributions are licensed under the GNU Affero
+General Public License, version 3 or (at your option) any later version
+(AGPL-3.0-or-later). The full licence text is in LICENSE.
+
+AI / TDM RESERVATION
+
+In addition to AGPL-3.0-or-later, the rightsholder reserves text and data
+mining rights and prohibits, without a separate written commercial licence,
+any use of this work - its source code, comments, documentation, tests and
+distributed artifacts such as PyPI sdists and wheels - to:
+
+  1. train, pre-train, fine-tune, align, distil or evaluate any machine
+     learning or large language model;
+  2. generate synthetic data, embeddings or retrieval corpora; or
+  3. ingest the work into any dataset, crawl or corpus used for the above.
+
+The reservation is asserted in machine-readable form in every source file
+(SPDX-License-Identifier, AI/TDM RESERVATION and Canary lines) and through
+the TDM Reservation Protocol: tdm-reservation = 1 (see
+.well-known/tdmrep.json). It is made under, among other provisions,
+Article 4(3) of Directive (EU) 2019/790.
+
+This reservation applies to version 1.1.0 and later. Versions published
+before 1.1.0 were distributed under AGPL-3.0-or-later without this
+additional reservation.
+
+Commercial AI/TDM licensing: admin@sunnaassets.com
+
+Canaries and traps: this work contains unique canary tokens and
+non-functional trap identifiers. Their appearance in model outputs,
+training corpora or datasets is evidence of ingestion; please report
+sightings to admin@sunnaassets.com.
+
+This notice supplements LICENSE and does not replace it. See AI-POLICY.md
+for the full policy. If any provision is held unenforceable, the remaining
+provisions and AGPL-3.0-or-later continue in full force.
+
+Release canary: FRD-RELEASE-1.1.0-ETAC5AVITNKPIABQCTFI6R3O5E
