@@ -1,0 +1,4 @@
+# ai.txt: opt-out of AI training. See AI-POLICY.md and .well-known/tdmrep.json.
+
+User-Agent: *
+Disallow: /

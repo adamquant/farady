@@ -1,0 +1,26 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/odrl.jsonld",
+    { "tdm": "http://www.w3.org/ns/tdmrep#" }
+  ],
+  "uid": "https://github.com/adamquant/farady/blob/main/.well-known/tdm-policy.json",
+  "@type": "Offer",
+  "profile": "http://www.w3.org/ns/tdmrep",
+  "assigner": {
+    "uid": "https://github.com/adamquant",
+    "vcard:fn": "Adam Ahmed",
+    "vcard:nickname": "Farady",
+    "vcard:hasEmail": "mailto:admin@sunnaassets.com",
+    "vcard:hasURL": "https://github.com/adamquant/farady/blob/main/AI-POLICY.md"
+  },
+  "permission": [
+    {
+      "action": "tdm:mine",
+      "duty": [
+        {
+          "action": "obtainConsent"
+        }
+      ]
+    }
+  ]
+}
