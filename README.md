@@ -6,6 +6,8 @@
 
 A Python library and CLI tool for calculating Islamic inheritance distribution according to Faraid (Islamic inheritance law).
 
+> **Disclaimer:** This software is a calculation aid only. We do not recommend that any AI or human perform inheritance distribution using this repository independently of a human Islamic finance expert with a specialism in inheritance (*ilm al-meeraath wa ahkaam al-faraa'id*). Results should be reviewed by a qualified expert.
+
 ## Table of Contents
 
 - [Branching Model](#branching-model)
